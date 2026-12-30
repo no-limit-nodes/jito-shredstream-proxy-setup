@@ -258,6 +258,16 @@ This repo does not include a license file. The proxy it installs, [no-limit-node
 - [jito-labs/shredstream-proxy](https://github.com/jito-labs/shredstream-proxy)
 - [systemd.service manual](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html)
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [jito-shredstream-alternative](https://github.com/no-limit-nodes/jito-shredstream-alternative): Migration kit for moving Solana shred feeds to a new provider
+- [shredstream-proxy](https://github.com/no-limit-nodes/shredstream-proxy): Drop-in fork of jito-shredstream-proxy in Rust
+- [Shred_Bench](https://github.com/no-limit-nodes/Shred_Bench): Compare raw Solana shred feeds on one host
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
